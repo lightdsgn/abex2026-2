@@ -369,6 +369,78 @@ body:not(.tv) .wrap{max-width:1120px;gap:14px;padding-top:12px}
 }
 .end .col{display:flex;flex-direction:column;gap:14px;min-width:0}
 @media (max-width:600px){.steps3{grid-template-columns:1fr}.steps3 li{display:flex;gap:6px;align-items:baseline}.steps3 b{display:inline;margin:0;white-space:nowrap}}
+
+/* ===== v3: contexto, sequência e novas telas ===== */
+.ask .ctx{margin:8px 0 0;font-size:.95rem;line-height:1.4;color:var(--ink);padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.3);border-left:3px solid #F16001}
+.ask h2{margin-top:10px}
+.streak{color:#fff;background:linear-gradient(90deg,#C10801,#F16001);border-radius:99px;padding:1px 8px}
+.msgapp .sig{position:relative}
+.wa-who{display:block}
+.mk .wa-head{background:#1d2a33}
+.mk-item{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#15212a;border-bottom:1px solid rgba(255,255,255,.06);font-size:.8rem}
+.mk-item b{display:block;font-size:.85rem}.mk-item span{color:#8696a0}
+.mk-ph{width:38px;height:38px;border-radius:8px;background:linear-gradient(160deg,#e9ecef,#adb5bd);flex:none}
+/* e-mail */
+.msgapp.mail{background:#fff;color:#1f1f1f}
+.ml-top{display:flex;justify-content:space-between;padding:6px 16px 10px;font-size:.88rem;color:#0b57d0}
+.ml-body{padding:4px 16px 20px;display:flex;flex-direction:column;gap:12px}
+.ml-subj h3{margin:0;font-family:var(--body);font-size:1.15rem;line-height:1.25;font-weight:600}
+.ml-from{display:flex;gap:10px;align-items:flex-start}
+.ml-av{width:38px;height:38px;border-radius:50%;background:#1a73e8;color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.ml-addr{display:block}.ml-addr b{font-size:.9rem;display:block}.ml-addr small{font-size:.74rem;color:#5f6368;word-break:break-all}
+.ml-from .mu{font-size:.72rem;color:#5f6368}
+.ml-p{margin:0;font-size:.9rem;line-height:1.45}
+.ml-link{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.ml-btn{background:#1a73e8;color:#fff;font-weight:600;font-size:.9rem;padding:10px 18px;border-radius:6px}
+.ml-url{font-size:.7rem;color:#5f6368;background:#f1f3f4;border-radius:6px;padding:4px 8px;word-break:break-all}
+.ml-url::before{content:"Ao tocar, abre: "}
+.ml-foot{margin:6px 0 0;font-size:.72rem;color:#5f6368;border-top:1px solid #e0e0e0;padding-top:10px}
+/* site */
+.msgapp.web{background:#f3f5f8;color:#1b2b40}
+.wb-bar{padding:4px 12px 10px;background:#fff}
+.wb-url{display:flex;align-items:center;gap:6px;background:#eef1f5;border-radius:99px;padding:9px 14px;font-size:.85rem;color:#1b2b40;word-break:break-all}
+.wb-url .lock{font-size:.75rem}
+.wb-ad{margin:0;padding:8px 14px;font-size:.75rem;background:#fff8e1;color:#6d5300;border-bottom:1px solid #f0e2b0}
+.wb-page{padding:14px;display:flex;flex-direction:column;gap:12px;flex:1}
+.wb-hd{display:flex;gap:10px;align-items:center}
+.wb-hd b{display:block;font-size:.98rem}.wb-hd small{font-size:.76rem;color:#5c6470}
+.wb-logo{width:44px;height:44px;border-radius:10px;background:#0c326f;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.85rem;flex:none}
+.wb-hd.gov .wb-logo{background:#fff;color:#1351b4;border:1.5px solid #1351b4;font-size:.75rem}
+.wb-card{background:#fff;border-radius:14px;padding:16px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.wb-form{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.wb-form label{font-size:.78rem;color:#5c6470;display:flex;flex-direction:column;gap:4px}
+.wb-in{border:1px solid #cfd6df;border-radius:8px;padding:10px;min-height:38px;color:#1b2b40;font-size:.9rem}
+.wb-cta{display:block;text-align:center;background:#0c7a3e;color:#fff;font-weight:700;font-size:.92rem;padding:12px;border-radius:10px}
+.wb-cta.gov{background:#1351b4;border-radius:99px}
+/* pagamento */
+.msgapp.pixs{background:#fff;color:#111}
+.px-top{display:flex;justify-content:space-between;align-items:center;padding:6px 16px 12px;border-bottom:1px solid #eee;font-size:.95rem}
+.px-body{padding:18px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.px-l{margin:0;font-size:.8rem;color:#666}
+.px-v{font-size:2.1rem;font-weight:700;letter-spacing:-.03em;margin-bottom:10px}
+.px-rows{display:flex;flex-direction:column;border-top:1px solid #eee}
+.px-r{display:flex;flex-direction:column;gap:2px;padding:11px 0;border-bottom:1px solid #eee}
+.px-r span{font-size:.75rem;color:#777}.px-r b{font-size:.95rem;font-weight:600}
+.px-btn{margin-top:auto;text-align:center;background:#820ad1;color:#fff;font-weight:700;padding:14px;border-radius:99px}
+/* ligação */
+.msgapp.call{background:linear-gradient(180deg,#1c2b3a,#0d141c);color:#fff}
+.cl-hd{text-align:center;padding:18px 16px 8px;display:flex;flex-direction:column;gap:4px;align-items:center}
+.cl-hd small{color:#9fb0c2;font-size:.78rem}
+.cl-who{display:flex;flex-direction:column;align-items:center}
+.cl-who b{font-size:1.5rem;font-weight:600;letter-spacing:-.02em}.cl-who span{font-size:1rem;color:#c8d4e0}
+.cl-tr{margin:12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cl-cap{margin:0;font-size:.72rem;color:#9fb0c2;text-transform:uppercase;letter-spacing:.05em}
+.cl-l{background:rgba(255,255,255,.08);border-radius:14px;padding:10px 12px;font-size:.9rem;line-height:1.4}
+.cl-l em{display:block;font-style:normal;font-size:.7rem;color:#9fb0c2;margin-bottom:2px}
+.cl-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:8px 24px;text-align:center;font-size:.72rem;color:#c8d4e0}
+.cl-btns span::before{content:"";display:block;width:52px;height:52px;margin:0 auto 4px;border-radius:50%;background:rgba(255,255,255,.12)}
+.cl-end{padding:14px 0 22px;display:flex;justify-content:center}
+.cl-end i{width:62px;height:62px;border-radius:50%;background:#ff3b30;display:block}
+/* instagram */
+.ig-art{position:relative;aspect-ratio:1/1;overflow:hidden;display:block}
+.ig .who small{font-size:.72rem}
+.ig-name{display:inline-block}
+.marked .ig-art.sig.on > .n{top:10px;right:10px;left:auto}
 </style>
 
 <div class="wrap">
@@ -408,372 +480,218 @@ const FIREBASE = {
 // A ordem dos casos é sorteada para cada jogador.
 const CASES = [
   {
-    id:"bonus", golpe:true, page:"Bônus Brasil Oficial", sub:"Patrocinado", av:"#0f7b3f", ini:"BB",
-    bg:"linear-gradient(160deg,#0c3b24,#0f7b3f 55%,#e2b007)", video:true,
-    kind:"Vídeo · 0:42",
-    title:"“Saquei R$ 4.800 na primeira semana”",
-    sub2:"Ex-jogador famoso recomenda a plataforma",
-    dom:"[link removido]", cta:"Jogar agora",
-    caption:"A plataforma que o Fenômeno usa 🔥 Cadastro com bônus liberado SÓ HOJE.",
-    comments:"Comentários desativados",
+    id:"advogado", golpe:true, page:"Dr. Ricardo Menezes · Advocacia", kind:"WhatsApp",
+    ctx:"Você tem uma ação trabalhista antiga contra uma empresa onde trabalhou.",
+    ui:{type:"chat", name:"Dr. Ricardo Menezes · Advocacia", status:"Conta comercial", av:"#2b3a55", skin:"#e8c4a8", avk:"page",
+      banner:{k:"num", t:"Este número não está salvo nos seus contatos. Adicionar · Bloquear"},
+      items:[
+        {h:"Boa tarde, Sra. Maria Aparecida. Aqui é do escritório que acompanha seu processo nº 0001284-55.2019.5.12.0038.", time:"14:02"},
+        {k:"dados", h:"Informo que a ação foi julgada procedente e o alvará de <b>R$ 8.420,00</b> já foi expedido em seu nome.", time:"14:02"},
+        {k:"taxa", h:"Para a liberação é necessário recolher as custas de <b>R$ 380,00</b> até às 17h de hoje.", time:"14:03"},
+        {k:"pix", h:"Chave Pix (CNPJ): 48.211.903/0001-07<br>Favorecido: <b>JR Assessoria Financeira LTDA</b>", time:"14:03"}]},
     flags:[
-      ["media","O vídeo é deepfake: rosto e voz de um ex-jogador famoso gerados por IA."],
-      ["title","Promessa de ganho rápido e alto. Nenhuma plataforma legítima garante lucro."],
-      ["caption","Urgência artificial: “só hoje” serve para você não parar para pensar."],
-      ["comments","Comentários desativados escondem as pessoas reclamando que perderam dinheiro."]
-    ],
-    caso:"A Meta processou golpistas por um vídeo falso do Ronaldo usado para promover cassino online. Os anúncios usavam “cloaking”: mostravam uma versão inocente para a revisão da plataforma e outra para o público.",
-    fonte:"Tecnoblog", url:"https://tecnoblog.net/noticias/meta-processa-golpistas-por-uso-de-videos-falsos-de-celebridades/",
-    art:`<div class="art" style="background:radial-gradient(circle at 70% 25%,#2fd17a 0,#0f7b3f 35%,#06301a 75%)">
-  <div class="abs" style="inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 60px,transparent 60px 120px)"></div>
-  <svg class="abs" style="left:40px;top:150px" width="460" height="760" viewBox="0 0 460 760">
-    <circle cx="230" cy="150" r="105" fill="#062414"/>
-    <path d="M40 760 C40 470 110 300 230 300 C350 300 420 470 420 760Z" fill="#062414"/>
-    <text x="230" y="560" text-anchor="middle" font-family="Bricolage Grotesque, Arial" font-weight="800" font-size="190" fill="#0f7b3f">9</text>
-  </svg>
-  <div class="abs" style="right:60px;top:150px;width:470px;background:#fff;color:#14161f;border-radius:44px;padding:40px;box-shadow:0 30px 80px rgba(0,0,0,.45)">
-    <div style="font-size:30px;font-weight:700;color:#6b6f80">Seu saldo</div>
-    <div class="d" style="font-size:96px;margin:8px 0 18px">R$ 4.800</div>
-    <div style="background:#e2f5ec;color:#13865a;border-radius:20px;padding:18px 22px;font-weight:900;font-size:32px">✔ Saque aprovado</div>
-    <div style="margin-top:22px;display:flex;gap:12px">
-      <div style="flex:1;height:22px;border-radius:11px;background:#e6e8ef"></div>
-      <div style="flex:.6;height:22px;border-radius:11px;background:#e6e8ef"></div>
-    </div>
-  </div>
-  <div class="abs chip" style="right:60px;top:560px;background:#e2b007;color:#2a1d00">BÔNUS LIBERADO</div>
-  <div class="abs" style="right:110px;top:660px;font-size:80px">🪙 💰 🪙</div>
-</div>`
+      ["num","Número que não está salvo e que nunca falou com você, mesmo dizendo ser do seu escritório."],
+      ["dados","O número do processo é real: processos são públicos e os golpistas consultam no site do tribunal."],
+      ["taxa","Custas e honorários são descontados do valor ou cobrados por boleto oficial do tribunal, nunca por Pix com prazo de horas."],
+      ["pix","O dinheiro vai para uma “assessoria financeira”, não para o escritório nem para o tribunal."],
+      [null,"Ligue para o telefone do advogado que você já tinha ou consulte o processo no site do tribunal."]],
+    caso:"O golpe do falso advogado cresceu muito: os criminosos usam dados reais de processos públicos e cobram “custas” para liberar um dinheiro que não existe."
   },
   {
-    id:"loja", golpe:false, page:"Loja Ventania", sub:"Patrocinado", av:"#2f5bea", ini:"LV", verified:true,
-    bg:"linear-gradient(150deg,#1d2b64,#2f5bea 60%,#8ea8ff)",
-    kind:"Foto", title:"Tênis de corrida: 15% off",
-    sub2:"De R$ 389 por R$ 330 até domingo",
-    dom:"lojaventania.com.br", cta:"Comprar",
-    caption:"Promoção de aniversário da loja. Frete grátis acima de R$ 299. Troca em 30 dias.",
-    comments:"Ver todos os 184 comentários",
+    id:"codigo", golpe:false, page:"SMS 29034 · código de acesso", kind:"SMS",
+    ctx:"Você acabou de trocar de celular e pediu para entrar no app do seu banco.",
+    ui:{type:"sms", name:"29034", status:"Mensagem de texto", av:"#5b5b60", ini:"#", when:"Hoje 10:41",
+      items:[{k:"txt", h:"Banco Sul: seu código de acesso é <b>482913</b>. Não compartilhe com ninguém. O Banco Sul nunca pede este código por telefone ou mensagem."}]},
     ok:[
-      ["title","Desconto realista: 15%, não 80%."],
-      ["dom","O link leva ao mesmo domínio da loja, que aparece no perfil."],
-      ["caption","Política de troca e frete claras."],
-      ["comments","Comentários abertos, com muita gente comentando."],
-      [null,"Mesmo assim, o hábito seguro é digitar o endereço da loja você mesmo em vez de clicar no anúncio."]
-    ],
-    caso:"Anúncio legítimo, criado para o jogo. Nem todo anúncio é golpe: o que separa os dois são os sinais.",
-    art:`<div class="art" style="background:linear-gradient(150deg,#1d2b64,#2f5bea 60%,#8ea8ff)">
-  <div class="abs" style="left:-120px;top:120px;width:900px;height:900px;border-radius:50%;background:rgba(255,255,255,.08)"></div>
-  <svg class="abs" style="left:110px;top:200px" width="820" height="440" viewBox="0 0 820 440">
-    <path d="M60 300 C60 220 120 200 200 190 C300 175 360 90 430 70 C470 60 500 90 520 130 C560 200 650 210 740 240 C800 260 800 330 760 350 L100 350 C70 350 60 330 60 300Z" fill="#ffffff"/>
-    <path d="M430 70 C470 60 500 90 520 130 C540 170 570 190 610 200 L560 240 C500 220 450 180 420 120Z" fill="#ff6b3d"/>
-    <path d="M200 200 C300 260 520 270 760 260" stroke="#2f5bea" stroke-width="14" fill="none"/>
-    <rect x="60" y="340" width="720" height="44" rx="22" fill="#14161f"/>
-    <g stroke="#14161f" stroke-width="10" stroke-linecap="round"><line x1="455" y1="110" x2="400" y2="150"/><line x1="480" y1="140" x2="425" y2="180"/><line x1="505" y1="170" x2="450" y2="210"/></g>
-  </svg>
-  <div class="abs" style="right:70px;top:110px;width:250px;height:250px;border-radius:50%;background:#ffcf33;color:#1d2b64;display:grid;place-items:center;text-align:center;transform:rotate(12deg);box-shadow:0 20px 50px rgba(0,0,0,.3)">
-    <div><div class="d" style="font-size:110px">15%</div><div style="font-size:44px;font-weight:900">OFF</div></div>
-  </div>
-  <div class="abs" style="left:80px;top:140px;font-size:40px;font-weight:700;opacity:.9">LOJA VENTANIA · CORRIDA</div>
-</div>`
+      ["txt","Você mesmo pediu o código, agora, no app oficial. É o banco confirmando que é você."],
+      ["txt","A mensagem não tem link, não pede resposta e avisa para não compartilhar o código."],
+      [null,"Use o código só no app que você abriu. Se alguém ligar pedindo esse número, é golpe."]],
+    caso:"Códigos de verificação por SMS são normais quando você mesmo está entrando em uma conta. O perigo é quando chegam sem você ter pedido, ou quando alguém pede para você repassar."
   },
   {
-    id:"restaurante", golpe:true, page:"Promo Restaurantes BR", sub:"Patrocinado", av:"#a3361b", ini:"PR",
-    bg:"linear-gradient(160deg,#3d1206,#a3361b 55%,#f08a24)", video:true,
-    kind:"Vídeo · 0:31",
-    title:"Rodízio completo por R$ 19,90",
-    sub2:"Apresentador de TV anuncia cupom de rede de restaurantes",
-    dom:"[link removido]", cta:"Pegar cupom",
-    caption:"Cupom liberado só para os 500 primeiros! Pague no Pix e apresente no restaurante.",
-    comments:"Ver 3 comentários",
+    id:"receita", golpe:true, page:"E-mail da “Receita Federal”", kind:"E-mail",
+    ctx:"Você declarou imposto de renda este ano.",
+    ui:{type:"mail", fromName:"Receita Federal do Brasil", from:"notificacao@receita-fazenda.gov.br.regularize.net", fk:"from", to:"maria.aparecida@gmail.com",
+      subject:"Pendência na Declaração IRPF 2026 – CPF ***.482.119-**", sk:"cpf",
+      body:[
+        "Prezado(a) contribuinte,",
+        "Identificamos inconsistência nas informações de rendimentos da sua Declaração de Ajuste Anual 2026. Para evitar a retenção da sua restituição e a inclusão do CPF na malha fina, regularize a pendência em até <b>48 horas</b>."],
+      bk:"prazo", btn:"Consultar pendência", lk:"link", url:"https://receita-fazenda.gov.br.regularize.net/irpf",
+      foot:"Ministério da Fazenda · Este é um e-mail automático, não responda."},
     flags:[
-      ["media","Deepfake: imagem e voz de um apresentador famoso criadas por IA."],
-      ["title","Preço impossível para o produto. Desconto bom demais é o principal alerta."],
-      ["caption","“Só para os 500 primeiros” cria pressa, e o pagamento antecipado por Pix não tem como ser estornado."],
-      ["page","A página não é o perfil oficial do restaurante nem do apresentador."]
-    ],
-    caso:"Um trio foi preso no DF por usar deepfake da imagem e da voz de Marcos Mion num anúncio de desconto inexistente no Outback.",
-    fonte:"Mais Goiás", url:"https://www.maisgoias.com.br/brasil/policia-prende-trio-por-golpes-digitais-com-uso-de-imagens-de-famosos-no-df/",
-    art:`<div class="art" style="background:linear-gradient(160deg,#3d1206,#a3361b 55%,#f08a24)">
-  <div class="abs" style="left:60px;top:135px"><span class="chip" style="background:#d6293f;color:#fff">● AO VIVO</span></div>
-  <svg class="abs" style="left:40px;top:190px" width="420" height="720" viewBox="0 0 420 720">
-    <circle cx="210" cy="140" r="100" fill="#2a0c03"/>
-    <path d="M30 720 C30 440 100 280 210 280 C320 280 390 440 390 720Z" fill="#2a0c03"/>
-    <rect x="290" y="330" width="34" height="150" rx="14" fill="#555" transform="rotate(20 307 405)"/>
-    <circle cx="282" cy="330" r="34" fill="#777"/>
-  </svg>
-  <div class="abs" style="right:60px;top:180px;width:520px;background:#fff7ec;color:#3d1206;border-radius:36px;padding:44px;box-shadow:0 30px 80px rgba(0,0,0,.4);border:6px dashed #f08a24">
-    <div style="font-size:34px;font-weight:900;color:#a3361b">CUPOM DE DESCONTO</div>
-    <div style="font-size:120px;line-height:1;margin:14px 0">🍖🥩</div>
-    <div class="d" style="font-size:110px">R$ 19,90</div>
-    <div style="font-size:32px;font-weight:700;margin-top:10px">rodízio completo</div>
-  </div>
-  <div class="abs chip" style="right:60px;top:720px;background:#ffcf33;color:#3d1206">SÓ 500 CUPONS!</div>
-</div>`
+      ["from","O endereço não termina em gov.br: o dono é “regularize.net”. O “gov.br” no meio é só enfeite."],
+      ["cpf","Mostrar parte do CPF passa confiança, mas esses dados circulam em vazamentos."],
+      ["prazo","Prazo curto e ameaça de malha fina para você agir sem pensar."],
+      ["link","O botão leva ao mesmo site falso, que pede CPF, senha do gov.br e dados bancários."],
+      [null,"Pendências reais aparecem no app ou no site da Receita, que você acessa digitando gov.br/receitafederal."]],
+    caso:"A Receita Federal não envia e-mail com link para regularizar pendências. Os avisos oficiais ficam no portal e-CAC, acessado pelo gov.br."
   },
   {
-    id:"libera", golpe:true, page:"Libera Brasil Gov", sub:"Patrocinado", av:"#1b5e20", ini:"LB",
-    bg:"linear-gradient(160deg,#0b2b10,#1b5e20 50%,#f9c513)",
-    kind:"Foto",
-    title:"Limpe seu nome por R$ 49",
-    sub2:"Novo programa do governo para quitar dívidas",
-    dom:"[link removido]", cta:"Consultar CPF",
-    caption:"Consulte se seu CPF tem direito. Programa termina esta semana!",
-    comments:"Comentários desativados",
-    flags:[
-      ["page","Página que se passa por governo. Órgão público não anuncia como “Gov” em perfil genérico."],
-      ["title","Programa inexistente. O nome imita um programa real para parecer oficial."],
-      ["cta","“Consultar CPF” serve para roubar seus dados pessoais."],
-      ["caption","Prazo curto e falso para apressar a decisão."]
-    ],
-    caso:"O Netlab, da UFRJ, encontrou 544 anúncios fraudulentos nas plataformas da Meta usando o nome do Desenrola Brasil ou de um programa inexistente chamado “Libera Brasil”.",
-    fonte:"Olhar Digital", url:"https://olhardigital.com.br/2026/07/31/seguranca/desenrola-brasil-veja-como-anuncios-falsos-tentam-enganar-usuarios/",
-    art:`<div class="art" style="background:linear-gradient(160deg,#0b2b10,#1b5e20 50%,#f9c513)">
-  <div class="abs" style="left:60px;top:135px;display:flex;align-items:center;gap:20px">
-    <svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="42" fill="#f9c513"/><circle cx="45" cy="45" r="28" fill="#1b5e20"/><path d="M28 47 L40 58 L63 34" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>
-    <div><div style="font-size:42px;font-weight:900">PROGRAMA LIBERA BRASIL</div><div style="font-size:28px;font-weight:700;opacity:.85">"novo programa do governo"</div></div>
-  </div>
-  <div class="abs" style="left:60px;right:60px;top:280px;background:#fff;color:#0b2b10;border-radius:40px;padding:48px;box-shadow:0 30px 80px rgba(0,0,0,.4)">
-    <div style="font-size:40px;font-weight:900">Consulte se seu CPF tem direito</div>
-    <div style="margin:28px 0;border:4px solid #c9d3c9;border-radius:20px;padding:26px 30px;font-size:46px;color:#9aa69a;letter-spacing:.06em">000.000.000-00</div>
-    <div style="background:#1b5e20;color:#fff;border-radius:20px;padding:26px;text-align:center;font-size:44px;font-weight:900">CONSULTAR CPF</div>
-  </div>
-  <div class="abs chip" style="right:60px;top:760px;background:#d6293f;color:#fff">⏰ TERMINA ESTA SEMANA</div>
-</div>`
-  },
-  {
-    id:"prefeitura", golpe:false, page:"Prefeitura de Vila Serena", sub:"Patrocinado", av:"#0f5ea8", ini:"VS", verified:true,
-    bg:"linear-gradient(160deg,#083a66,#0f5ea8 55%,#62b6f0)",
-    kind:"Foto",
-    title:"Vacinação contra a gripe começa segunda",
-    sub2:"Gratuita e sem agendamento, em todos os postos de saúde",
-    dom:"vilaserena.sp.gov.br/vacina", cta:"Saiba mais",
-    caption:"Leve documento com foto e cartão do SUS. A prefeitura não pede dados, CPF ou pagamento por mensagem ou link.",
-    comments:"Ver todos os 96 comentários",
+    id:"google", golpe:false, page:"E-mail do Google · novo acesso", kind:"E-mail",
+    ctx:"Você acabou de entrar no seu e-mail pelo computador da escola.",
+    ui:{type:"mail", fromName:"Google", from:"no-reply@accounts.google.com", fk:"from", to:"maria.aparecida@gmail.com",
+      subject:"Alerta de segurança: novo acesso em Windows", sk:null,
+      body:[
+        "Detectamos um novo login na sua Conta do Google em um dispositivo Windows.",
+        "<b>Chapecó, SC · hoje, 19:12</b>",
+        "Se foi você, não precisa fazer nada. Se não foi, ajudaremos você a proteger sua conta."],
+      bk:"nada", btn:"Verificar atividade", lk:"link", url:"https://myaccount.google.com/notifications",
+      foot:"Você recebeu este e-mail para informar sobre mudanças importantes na sua Conta do Google."},
     ok:[
-      ["dom","O endereço termina em .gov.br, domínio que só órgãos públicos conseguem registrar."],
-      ["cta","O botão só leva a informações. Não pede CPF, cadastro nem pagamento."],
-      ["caption","A própria prefeitura avisa que não pede dados por mensagem."],
-      [null,"Na dúvida, confira no site ou nas redes oficiais da prefeitura da sua cidade."]
-    ],
-    caso:"Anúncio legítimo, criado para o jogo. Órgão público de verdade usa endereço .gov.br e não cobra nada para dar informação. Programas falsos costumam pedir CPF ou uma “taxa”.",
-    art:`<div class="art" style="background:linear-gradient(160deg,#083a66,#0f5ea8 55%,#62b6f0)">
-  <div class="abs" style="right:-160px;top:-160px;width:620px;height:620px;border-radius:50%;background:rgba(255,255,255,.07)"></div>
-  <div class="abs" style="left:60px;top:120px;display:flex;align-items:center;gap:22px">
-    <svg width="96" height="96" viewBox="0 0 96 96"><path d="M48 6 L86 20 V48 C86 70 70 84 48 92 C26 84 10 70 10 48 V20Z" fill="#fff"/><path d="M40 30h16v12h12v16H56v12H40V58H28V42h12z" fill="#0f5ea8"/></svg>
-    <div><div style="font-size:34px;font-weight:900">PREFEITURA DE VILA SERENA</div><div style="font-size:28px;font-weight:700;opacity:.85">Secretaria Municipal de Saúde</div></div>
-  </div>
-  <div class="abs d" style="left:60px;top:270px;font-size:118px">VACINAÇÃO<br>CONTRA A GRIPE</div>
-  <div class="abs" style="left:60px;right:60px;top:540px;background:#fff;color:#083a66;border-radius:36px;padding:40px 44px;box-shadow:0 30px 80px rgba(0,0,0,.3);display:flex;flex-direction:column;gap:20px">
-    <div style="font-size:38px;font-weight:900">Todos os postos de saúde</div>
-    <div style="font-size:36px;font-weight:700">Segunda a sexta, das 8h às 17h</div>
-    <div style="font-size:36px;font-weight:700">Leve documento com foto e cartão do SUS</div>
-  </div>
-  <div class="abs chip" style="left:60px;top:880px;background:#ffd23f;color:#083a66">GRATUITO · SEM AGENDAMENTO</div>
-</div>`
+      ["from","Remetente oficial: o domínio antes da primeira barra é google.com."],
+      ["nada","Bate com o que você acabou de fazer e diz que, se foi você, não precisa fazer nada."],
+      ["link","O botão leva para myaccount.google.com, a página oficial da conta."],
+      [null,"Mesmo assim, o mais seguro é abrir o app do Gmail e conferir em Gerenciar sua conta › Segurança."]],
+    caso:"Alertas de novo acesso são uma proteção real. Quando o acesso não foi seu, troque a senha pelo app ou digitando o endereço, não por links."
   },
   {
-    id:"blackfriday", golpe:false, page:"Eletro Vale", sub:"Patrocinado", av:"#1a1a1a", ini:"EV", verified:true,
-    bg:"linear-gradient(160deg,#000,#2a2a2a 60%,#ffd400)",
-    kind:"Foto",
-    title:"TV 50\" 4K de R$ 2.799 por R$ 1.999",
-    sub2:"Black Friday até domingo ou enquanto durar o estoque",
-    dom:"eletrovale.com.br/black-friday", cta:"Comprar",
-    caption:"Black Friday Eletro Vale. Cartão em até 12x sem juros, boleto ou Pix no nosso site. Retire grátis em uma das 40 lojas.",
-    comments:"Ver todos os 1.027 comentários",
+    id:"svrfalso", golpe:true, page:"Site “Valores a Receber”", kind:"Site",
+    ctx:"Você viu no jornal que existe dinheiro esquecido em bancos e procurou no Google.",
+    ui:{type:"web", url:"valoresareceber-consulta.com/resgate", uk:"url", ad:true, adk:"ad",
+      brand:"Sistema de Valores a Receber", sub:"Consulte e resgate valores esquecidos em instituições financeiras",
+      card:`<p style="margin:0 0 6px;font-size:.82rem;color:#5c6470">CPF consultado: ***.482.119-**</p>
+        <div style="font-size:.85rem;color:#1b2b40">Você possui</div>
+        <div style="font-size:2rem;font-weight:700;color:#0c7a3e;letter-spacing:-.02em">R$ 1.348,72</div>
+        <div style="font-size:.8rem;color:#5c6470;margin-bottom:10px">disponíveis em 2 instituições</div>`,
+      fields:[["Chave Pix para receber",""],["Senha do aplicativo do banco","••••••"]], fk:"senha",
+      cta:"Pagar taxa de resgate R$ 19,90", ck:"taxa"},
+    flags:[
+      ["ad","Apareceu como anúncio patrocinado no topo da busca. Golpistas pagam para ficar acima do site oficial."],
+      ["url","O endereço oficial é valoresareceber.bcb.gov.br. Este termina em “.com”."],
+      ["senha","Nenhum serviço oficial pede a senha do seu banco."],
+      ["taxa","O resgate oficial é gratuito. Cobrar “taxa de resgate” é a marca do golpe."],
+      [null,"Consulte só pelo site do Banco Central, entrando com sua conta gov.br prata ou ouro."]],
+    caso:"Sites falsos do Sistema de Valores a Receber se espalharam por anúncios em buscadores. O serviço do Banco Central é gratuito e nunca pede senha."
+  },
+  {
+    id:"svroficial", golpe:false, page:"valoresareceber.bcb.gov.br", kind:"Site",
+    ctx:"Você digitou o endereço do Sistema de Valores a Receber que viu no site do Banco Central.",
+    ui:{type:"web", url:"valoresareceber.bcb.gov.br", uk:"url", ad:false, gov:true,
+      brand:"Sistema de Valores a Receber", sub:"Banco Central do Brasil",
+      card:`<p style="margin:0 0 10px;font-size:.92rem;color:#1b2b40;line-height:1.4">Para consultar se você tem valores a receber, entre com sua conta <b>gov.br</b> nível prata ou ouro.</p>
+        <p style="margin:0 0 12px;font-size:.8rem;color:#5c6470">O serviço é gratuito. O Banco Central não envia links por e-mail, SMS ou WhatsApp e não pede senhas.</p>`,
+      fields:[], fk:null, cta:"Entrar com gov.br", ck:"gov"},
     ok:[
-      ["title","Desconto de 29% é alto, mas comum na Black Friday para esse produto. Não é um preço impossível."],
-      ["media","Tem prazo, mas a Black Friday tem mesmo data para acabar. Pressa sozinha não prova golpe; o que pesa é a pressa junto com outros sinais."],
-      ["caption","Várias formas de pagamento dentro do site da loja, e retirada em loja física."],
-      ["page","Página verificada, com o mesmo nome do domínio, e comentários abertos."],
-      [null,"Mesmo assim, digite o endereço da loja no navegador em vez de clicar e confira se o preço é o mesmo lá."]
-    ],
-    caso:"Anúncio legítimo, criado para o jogo. Na Black Friday aparecem muitas lojas falsas copiando ofertas reais, então o hábito de digitar o endereço vale ainda mais nessa época.",
-    art:`<div class="art" style="background:radial-gradient(circle at 78% 26%,#3d3d3d,#161616 50%,#000 85%)">
-  <div class="abs" style="left:60px;top:120px;font-size:38px;font-weight:900;letter-spacing:.08em;color:#ffd400">ELETRO VALE</div>
-  <div class="abs d" style="left:60px;top:190px;font-size:150px">BLACK<br>FRIDAY</div>
-  <svg class="abs" style="left:610px;top:150px" width="420" height="330" viewBox="0 0 420 330">
-    <rect x="0" y="0" width="420" height="260" rx="16" fill="#2b2b2b"/>
-    <rect x="14" y="14" width="392" height="232" rx="8" fill="#1d4ed8"/>
-    <path d="M14 200 L120 120 L200 180 L300 90 L406 170 L406 246 L14 246Z" fill="#60a5fa"/>
-    <circle cx="330" cy="70" r="28" fill="#fde68a"/>
-    <rect x="190" y="260" width="40" height="40" fill="#2b2b2b"/>
-    <rect x="120" y="296" width="180" height="18" rx="9" fill="#2b2b2b"/>
-  </svg>
-  <div class="abs" style="left:60px;top:530px;width:560px;background:#fff;color:#111;border-radius:36px;padding:40px 44px;box-shadow:0 30px 80px rgba(0,0,0,.5)">
-    <div style="font-size:34px;font-weight:700;color:#555">TV 50" 4K</div>
-    <div style="font-size:34px;font-weight:700;color:#888;text-decoration:line-through;margin-top:10px">de R$ 2.799</div>
-    <div class="d" style="font-size:116px;margin:6px 0 12px">R$ 1.999</div>
-    <div style="font-size:30px;font-weight:700">em até 12x sem juros</div>
-  </div>
-  <div class="abs" style="right:80px;top:540px;width:230px;height:230px;border-radius:50%;background:#ffd400;color:#111;display:grid;place-items:center;transform:rotate(-10deg)"><div class="d" style="font-size:92px">-29%</div></div>
-  <div class="abs chip" style="right:60px;top:830px;background:#fff;color:#111">ATÉ DOMINGO</div>
-</div>`
+      ["url","O endereço termina em bcb.gov.br, do Banco Central."],
+      ["gov","O acesso é pelo login do gov.br, sem pedir senha do banco nem chave Pix."],
+      ["url","Você chegou digitando o endereço, não por anúncio ou link de mensagem."]],
+    caso:"Este é o caminho certo: o próprio site avisa que é gratuito e que o Banco Central não manda links."
   },
   {
-    id:"parente", golpe:true, page:"+55 49 9 8xxx-0217", sub:"WhatsApp · número não salvo", av:"#3b4a54", ini:"?",
-    bg:"#0b141a", kind:"Mensagem",
-    title:"“Oi mãe, troquei de número”",
-    sub2:"Mensagem de um número desconhecido",
-    dom:"Este número não está nos seus contatos", cta:"Responder",
-    caption:"Consegue me fazer um Pix de R$ 1.850 agora? Amanhã te devolvo, é urgente.",
-    comments:"A foto do perfil é igual à do seu filho",
+    id:"boleto", golpe:true, page:"Boleto da conta de luz", kind:"Pagamento",
+    ctx:"A “Celesc” mandou a conta de luz por WhatsApp. Você abriu o app do banco para pagar.",
+    ui:{type:"pix", title:"Confirmar pagamento", valor:"R$ 187,43", vk:null,
+      rows:[["Beneficiário","Rápido Pagamentos e Serviços LTDA","bene"],["CNPJ","39.448.201/0001-60",null],["Instituição","Banco Digital XPTO","inst"],["Vencimento","05/12/2026",null],["Descrição","Fatura energia 11/2026",null]],
+      btn:"Pagar R$ 187,43"},
     flags:[
-      ["page","Número novo, que não está salvo no seu celular. O golpista sempre diz que “trocou de número”."],
-      ["caption","Pedido de dinheiro com pressa: “agora”, “urgente”, “amanhã te devolvo”."],
-      ["comments","A foto foi copiada do perfil público do seu filho. Foto igual não prova nada."],
-      [null,"Antes de pagar, ligue para o número antigo ou faça uma chamada de vídeo."]
-    ],
-    caso:"O golpe do falso parente é um dos mais comuns no Brasil: o golpista copia a foto pública de alguém da família e pede dinheiro por um número novo.",
-    art:`<div class="art" style="background:#0b141a">
-  <div class="abs" style="left:0;right:0;top:0;height:150px;background:#202c33;display:flex;align-items:center;gap:28px;padding:0 50px 0 230px">
-    <svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="48" fill="#6b7c85"/><circle cx="48" cy="38" r="18" fill="#cfd8dc"/><path d="M16 88c4-16 17-25 32-25s28 9 32 25" fill="#cfd8dc"/></svg>
-    <div><div style="font-size:40px;font-weight:700">+55 49 9 8xxx-0217</div><div style="font-size:30px;color:#8696a0">online</div></div>
-  </div>
-  <div class="abs" style="left:50px;top:200px;width:820px;display:flex;flex-direction:column;gap:22px">
-    <div style="align-self:flex-start;background:#202c33;border-radius:0 30px 30px 30px;padding:24px 32px;font-size:44px;line-height:1.25">Oi mãe, tudo bem?</div>
-    <div style="align-self:flex-start;background:#202c33;border-radius:0 30px 30px 30px;padding:24px 32px;font-size:44px;line-height:1.25">Troquei de número, salva esse aqui</div>
-    <div style="align-self:flex-start;background:#202c33;border-radius:0 30px 30px 30px;padding:24px 32px;font-size:44px;line-height:1.25">Meu app do banco travou e preciso pagar um boleto hoje</div>
-    <div style="align-self:flex-start;background:#202c33;border-radius:0 30px 30px 30px;padding:24px 32px;font-size:44px;line-height:1.25">Consegue me fazer um Pix de <b>R$ 1.850</b>? Amanhã te devolvo</div>
-  </div>
-  <div class="abs" style="left:50px;right:50px;bottom:50px;height:96px;border-radius:48px;background:#2a3942;color:#8696a0;font-size:36px;display:flex;align-items:center;padding:0 40px">Mensagem</div>
-</div>`
+      ["bene","O beneficiário deveria ser a própria distribuidora de energia, e não uma empresa de pagamentos desconhecida."],
+      ["inst","A conta é de um banco digital qualquer, não do banco que a distribuidora usa."],
+      [null,"O valor e a descrição batem com uma conta normal: por isso a pessoa paga sem olhar o beneficiário."],
+      [null,"Baixe a segunda via no app ou site oficial da distribuidora. Antes de confirmar, sempre leia o nome do beneficiário."]],
+    caso:"No golpe do boleto falso, o documento é copiado de uma conta real e só os dados de pagamento são trocados. A única forma de perceber é ler o beneficiário antes de pagar."
   },
   {
-    id:"voz", golpe:true, page:"Neto (número novo)", sub:"WhatsApp · áudio de 0:24", av:"#7a4b2a", ini:"N",
-    bg:"#0b141a", kind:"Áudio",
-    title:"Áudio: “Vó, bati o carro, me ajuda”",
-    sub2:"A voz é igualzinha à do seu neto",
-    dom:"Número novo, não está nos seus contatos", cta:"Ouvir de novo",
-    caption:"Vó, sou eu! Bati o carro, tô na delegacia e preciso de R$ 2.000 agora pro advogado. Não conta pro pai, por favor.",
-    comments:"Ele pede para você não ligar porque “o celular está sem bateria”",
+    id:"ligacao", golpe:true, page:"Ligação da “central do banco”", kind:"Ligação",
+    ctx:"O nome do seu banco e o número da central apareceram na tela.",
+    ui:{type:"call", name:"Banco Sul · Central", num:"4004-0001", nk:"num",
+      lines:[
+        {who:"Atendente", t:"Boa noite, Sr. João Batista, final do CPF 119? Aqui é da central de segurança do Banco Sul."},
+        {who:"Atendente", k:"susto", t:"Identificamos uma tentativa de Pix de R$ 4.800 para uma conta no Pará. Foi o senhor?"},
+        {who:"Atendente", k:"codigo", t:"Para cancelar, vou enviar agora um código por SMS. O senhor só precisa me ler os números."}]},
     flags:[
-      ["media","A voz pode ser clonada por inteligência artificial. Bastam poucos segundos de um áudio ou vídeo do seu neto nas redes."],
-      ["caption","Pede segredo (“não conta pro pai”) e dinheiro urgente. O golpe tenta te afastar da família."],
-      ["comments","Pedir para você não ligar é para impedir que você confirme a história."],
-      ["dom","Número novo de novo: o mesmo truque do falso parente."],
-      [null,"Combine uma palavra de segurança com a família e ligue de volta para o número que você já conhece."]
-    ],
-    caso:"A Polícia Civil de São Paulo alertou para golpes com voz clonada por IA: criminosos fazem ligações mudas para gravar a voz da vítima e depois criam áudios falsos pedindo dinheiro a parentes.",
-    fonte:"BandNews FM", url:"https://www.band.com.br/bandnews-fm/noticias/policia-alerta-para-golpe-que-usa-ia-para-clonar-voz-de-vitimas-202510101913",
-    art:`<div class="art" style="background:#0b141a">
-  <div class="abs" style="left:0;right:0;top:0;height:150px;background:#202c33;display:flex;align-items:center;gap:28px;padding:0 50px 0 230px">
-    <svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="48" fill="#7a4b2a"/><circle cx="48" cy="38" r="18" fill="#f1d3bd"/><path d="M16 88c4-16 17-25 32-25s28 9 32 25" fill="#f1d3bd"/></svg>
-    <div><div style="font-size:40px;font-weight:700">Neto</div><div style="font-size:30px;color:#8696a0">gravando áudio…</div></div>
-  </div>
-  <div class="abs" style="left:50px;top:240px;width:900px;background:#202c33;border-radius:0 40px 40px 40px;padding:40px 44px;display:flex;align-items:center;gap:34px">
-    <svg width="110" height="110" viewBox="0 0 110 110"><circle cx="55" cy="55" r="55" fill="#00a884"/><path d="M44 34 L78 55 L44 76Z" fill="#fff"/></svg>
-    <div style="flex:1;display:flex;align-items:center;gap:7px;height:110px">${[30,52,70,44,88,60,36,74,96,58,40,66,90,48,30,62,84,54,38,72,50,34,64,42,28,56,46,32].map(h=>`<i style="display:block;width:10px;height:${h}px;border-radius:5px;background:#8696a0"></i>`).join('')}</div>
-    <div style="font-size:34px;color:#8696a0">0:24</div>
-  </div>
-  <div class="abs" style="left:50px;top:470px;background:#202c33;border-radius:0 30px 30px 30px;padding:24px 32px;font-size:44px">Vó, me responde rápido</div>
-  <div class="abs" style="left:50px;top:600px;background:#202c33;border-radius:0 30px 30px 30px;padding:24px 32px;font-size:44px">Não liga, tô sem bateria</div>
-  <div class="abs" style="right:50px;bottom:60px;width:560px;border:3px dashed rgba(255,255,255,.35);border-radius:30px;padding:28px 32px;font-size:34px;line-height:1.3;color:#cfd8dc">Voz criada por IA a partir de um vídeo postado nas redes</div>
-</div>`
+      ["num","O número que aparece na tela pode ser falsificado. Ver o número oficial não prova que é o banco."],
+      ["susto","Uma transação alta e estranha para causar susto e fazer você seguir as instruções."],
+      ["codigo","Banco nunca pede para você ler um código. Esse código é o que libera o acesso à sua conta."],
+      [null,"Desligue e ligue você para o número do verso do cartão, de preferência de outro telefone."]],
+    caso:"Com o código lido pela vítima, o golpista entra na conta dela ou cadastra o celular dele como dispositivo confiável."
   },
   {
-    id:"inss", golpe:true, page:"INSS-AVISO", sub:"SMS · agora", av:"#1351b4", ini:"IN",
-    bg:"#f2f2f7", kind:"SMS",
-    title:"“Seu benefício será BLOQUEADO em 24h”",
-    sub2:"Mensagem pedindo atualização de cadastro",
-    dom:"inss-atualiza-cadastro.com", cta:"Abrir link",
-    caption:"INSS: Seu beneficio sera BLOQUEADO em 24h por falta de atualizacao cadastral. Regularize agora pelo link.",
-    comments:"O remetente não é um número oficial",
+    id:"olx", golpe:true, page:"Comprador no marketplace", kind:"Marketplace",
+    ctx:"Você anunciou sua geladeira usada por R$ 1.200 em um site de vendas.",
+    ui:{type:"chat", name:"Carlos Eduardo", status:"Comprador · perfil criado há 3 dias", av:"#4f6d3a", skin:"#d9b38c", avk:"perfil", market:true,
+      items:[
+        {h:"Boa tarde! A geladeira ainda está disponível? Fechado no valor, nem precisa baixar.", time:"16:20"},
+        {k:"fora", h:"Me passa seu WhatsApp que é mais rápido pra combinar a retirada?", time:"16:21"},
+        {k:"link", h:"Já paguei pela plataforma. Pra liberar o dinheiro, confirma seus dados nesse link que eles mandaram: <span style=\"color:#53bdeb;text-decoration:underline\">pagamento-seguro-vendas.com/liberar</span>", time:"16:34"}]},
     flags:[
-      ["title","Ameaça com prazo curto: medo e pressa para você clicar sem pensar."],
-      ["dom","O endereço não termina em .gov.br. Os serviços oficiais do INSS ficam dentro de gov.br."],
-      ["caption","Texto sem acento, com palavra em maiúsculas e ameaça: padrão dos SMS falsos."],
-      [null,"Na dúvida, abra o app Meu INSS ou ligue 135, a central oficial. Nunca pelo link da mensagem."]
-    ],
-    caso:"Golpistas usam o nome do INSS para roubar dados e senhas de aposentados e pensionistas. Qualquer atualização deve ser feita no app Meu INSS ou pelo telefone 135.",
-    art:`<div class="art" style="background:#f2f2f7;color:#111">
-  <div class="abs" style="left:0;right:0;top:0;height:210px;background:#fff;border-bottom:2px solid #e5e5ea;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px">
-    <div style="width:100px;height:100px;border-radius:50%;background:#1351b4;color:#fff;display:grid;place-items:center;font-size:40px;font-weight:700">IN</div>
-    <div style="font-size:34px;font-weight:700">INSS-AVISO</div>
-  </div>
-  <div class="abs" style="left:0;right:0;top:250px;text-align:center;font-size:28px;color:#8e8e93">Mensagem de texto · Hoje 09:12</div>
-  <div class="abs" style="left:50px;top:320px;width:860px;background:#e5e5ea;border-radius:44px 44px 44px 12px;padding:40px 44px;font-size:46px;line-height:1.3">INSS: Seu beneficio sera <b>BLOQUEADO</b> em 24h por falta de atualizacao cadastral. Regularize agora: <span style="color:#0a64d6;text-decoration:underline">inss-atualiza-cadastro.com</span></div>
-  <div class="abs" style="left:50px;right:50px;bottom:50px;height:96px;border-radius:48px;border:2px solid #d1d1d6;background:#fff;color:#8e8e93;font-size:36px;display:flex;align-items:center;padding:0 40px">Mensagem de texto</div>
-</div>`
+      ["perfil","Perfil recém-criado e sem histórico de compras."],
+      ["fora","Pedir para sair da plataforma tira a proteção que o site oferece."],
+      ["link","O site de vendas não manda link por mensagem para “liberar pagamento”. A página falsa pede dados do cartão."],
+      [null,"Confira se o pagamento entrou no app do site ou no seu extrato. Não clique em links do comprador."]],
+    caso:"No golpe do falso pagamento, o “comprador” manda um link que imita a página do marketplace para roubar os dados bancários do vendedor."
   },
   {
-    id:"central", golpe:true, page:"BANCO-SEGURO", sub:"SMS · 23:14", av:"#3a3a3c", ini:"BS",
-    bg:"#000", kind:"SMS",
-    title:"“Compra de R$ 1.890 aprovada”",
-    sub2:"Não reconhece? Ligue para a central",
-    dom:"0800 [número removido]", cta:"Ligar",
-    caption:"Compra aprovada R$ 1.890,00 em LOJA ONLINE. Nao reconhece? Ligue AGORA para a Central de Seguranca.",
-    comments:"Você não fez nenhuma compra hoje",
-    flags:[
-      ["title","Valor alto e susto à noite: o objetivo é você ligar no impulso."],
-      ["dom","O número da mensagem leva ao golpista, que finge ser a central e pede seus dados e códigos."],
-      ["caption","“Ligue AGORA” cria pressa. O banco de verdade avisa pelo app."],
-      [null,"Não ligue para número de mensagem. Abra o app do banco ou ligue no número atrás do cartão."]
-    ],
-    caso:"É o começo do golpe da falsa central: quem liga cai num falso atendente que pede senha, código ou uma transferência “para proteger a conta”.",
-    art:`<div class="art" style="background:linear-gradient(180deg,#1c1c1e,#000)">
-  <div class="abs" style="left:0;right:0;top:110px;text-align:center;font-size:200px;font-weight:300;letter-spacing:-6px;color:#fff">23:14</div>
-  <div class="abs" style="left:0;right:0;top:340px;text-align:center;font-size:36px;color:#c7c7cc">sábado, 22 de novembro</div>
-  <div class="abs" style="left:50px;right:50px;top:470px;border-radius:44px;background:rgba(255,255,255,.16);padding:34px 38px;display:flex;gap:28px;align-items:flex-start">
-    <div style="width:90px;height:90px;border-radius:22px;background:#34c759;flex:none;display:grid;place-items:center"><svg width="54" height="54" viewBox="0 0 24 24" fill="#fff"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.4 1.3 4.6 3.4 6.1L4.5 21l4.2-2.3c1 .2 2.1.3 3.3.3 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg></div>
-    <div style="flex:1"><div style="display:flex;justify-content:space-between;font-size:30px;color:#c7c7cc"><b style="color:#fff">BANCO-SEGURO</b><span>agora</span></div>
-      <div style="font-size:40px;line-height:1.3;margin-top:10px">Compra aprovada <b>R$ 1.890,00</b> em LOJA ONLINE. Nao reconhece? Ligue AGORA para a Central de Seguranca: 0800 [removido]</div></div>
-  </div>
-</div>`
-  },
-  {
-    id:"emprestimo", golpe:true, page:"Crédito Fácil Já", sub:"Patrocinado", av:"#0b7a3b", ini:"CF",
-    bg:"linear-gradient(160deg,#04361a,#0b7a3b 60%,#d4b106)", kind:"Foto",
-    title:"R$ 10.000 aprovados, mesmo negativado",
-    sub2:"Sem consulta ao SPC e Serasa",
-    dom:"[link removido]", cta:"Quero meu crédito",
-    caption:"Liberação em 10 minutos! Só pagar a taxa de liberação de R$ 290 pelo Pix e o dinheiro cai na hora.",
-    comments:"Comentários desativados",
-    flags:[
-      ["title","Aprovação garantida, sem consulta e para negativado: promessa que nenhuma financeira séria faz."],
-      ["caption","Taxa antecipada: pediu dinheiro para liberar o empréstimo, é golpe."],
-      ["comments","Comentários desativados escondem quem já caiu."],
-      ["page","Não é um banco ou financeira conhecida. Dá para conferir se a empresa é autorizada no site do Banco Central."]
-    ],
-    caso:"O golpe do falso empréstimo cobra uma “taxa de liberação” e desaparece com o dinheiro. Empréstimo de verdade não cobra nada antes de liberar.",
-    art:`<div class="art" style="background:radial-gradient(circle at 75% 20%,#20b35d 0,#0b7a3b 40%,#04361a 85%)">
-  <div class="abs" style="left:70px;top:130px;font-size:44px;font-weight:700;opacity:.85">CRÉDITO FÁCIL JÁ</div>
-  <div class="abs" style="left:70px;top:210px;width:620px;background:#fff;color:#04361a;border-radius:44px;padding:44px;box-shadow:0 30px 80px rgba(0,0,0,.4)">
-    <div style="font-size:34px;font-weight:700;color:#0b7a3b">Seu crédito foi aprovado</div>
-    <div class="d" style="font-size:130px;margin:12px 0">R$ 10.000</div>
-    <div style="background:#e2f5ec;border-radius:20px;padding:18px 24px;font-size:32px;font-weight:700">Mesmo negativado · sem consulta</div>
-  </div>
-  <svg class="abs" style="right:70px;top:230px" width="280" height="280" viewBox="0 0 280 280"><circle cx="140" cy="140" r="130" fill="#d4b106"/><circle cx="140" cy="140" r="100" fill="none" stroke="#04361a" stroke-width="10"/><text x="140" y="178" text-anchor="middle" font-size="120" font-weight="800" fill="#04361a">$</text></svg>
-  <div class="abs chip" style="left:70px;top:720px;background:#d4b106;color:#2a1d00">Só pagar a taxa de liberação</div>
-  <div class="abs chip" style="left:70px;top:830px;background:#fff;color:#04361a">Cai em 10 minutos</div>
-</div>`
-  },
-  {
-    id:"provadevida", golpe:false, page:"Governo Federal", sub:"Patrocinado", av:"#1351b4", ini:"GF", verified:true,
-    bg:"linear-gradient(150deg,#071d41,#1351b4 60%,#2670e8)", kind:"Foto",
-    title:"Prova de vida do INSS é automática",
-    sub2:"Você não precisa ir ao banco nem enviar documentos",
-    dom:"gov.br/inss", cta:"Saiba mais",
-    caption:"A prova de vida é feita pelo cruzamento de dados do governo. Não pedimos dados, fotos ou pagamentos por mensagem.",
-    comments:"Ver todos os 312 comentários",
+    id:"clinica", golpe:false, page:"Clínica Sorriso", kind:"WhatsApp",
+    ctx:"Você marcou uma consulta no dentista semana passada e salvou o número da clínica.",
+    ui:{type:"chat", name:"Clínica Sorriso", status:"Conta comercial", av:"#2a8a8a", skin:"#ffffff", avk:"page", saved:true,
+      items:[
+        {k:"txt", h:"Olá, Maria! Lembrete da sua consulta com a Dra. Ana amanhã, 03/12, às 14h.", time:"09:15"},
+        {k:"resp", h:"Responda 1 para confirmar ou 2 para remarcar. Qualquer dúvida, ligue (49) 3322-xxxx.", time:"09:15"}]},
     ok:[
-      ["page","Perfil oficial e verificado do Governo Federal."],
-      ["dom","O link fica dentro de gov.br."],
-      ["caption","Só informa. Não pede dados, foto nem pagamento."],
-      ["comments","Comentários abertos, com muita gente participando."],
-      [null,"Mesmo assim, para resolver qualquer coisa, entre direto no app Meu INSS em vez de clicar no anúncio."]
-    ],
-    caso:"Anúncio legítimo criado para o jogo. Desde 2022 a prova de vida do INSS é feita automaticamente, pelo cruzamento de dados do governo.",
-    art:`<div class="art" style="background:linear-gradient(150deg,#071d41,#1351b4 60%,#2670e8)">
-  <div class="abs" style="left:-140px;top:420px;width:900px;height:900px;border-radius:50%;background:rgba(255,255,255,.07)"></div>
-  <div class="abs" style="left:80px;top:130px;font-size:40px;font-weight:700;opacity:.9">gov.br · INSS</div>
-  <div class="abs d" style="left:80px;top:220px;width:900px;font-size:120px">Prova de vida agora é automática</div>
-  <svg class="abs" style="right:80px;bottom:120px" width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="140" fill="#fff"/><path d="M90 155 L135 200 L215 110" fill="none" stroke="#1351b4" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  <div class="abs" style="left:80px;bottom:130px;width:560px;font-size:44px;line-height:1.25;font-weight:600">Sem ir ao banco. Sem enviar documento. Sem pagar nada.</div>
-</div>`
+      ["page","Número que você mesmo salvou quando marcou a consulta."],
+      ["txt","Combina com algo que você fez: marcou uma consulta para amanhã."],
+      ["resp","Não pede dinheiro, código, dados ou clique em link. Só pede para confirmar."]],
+    caso:"Nem toda mensagem automática é golpe. O que importa é se combina com algo que você fez e se pede dinheiro, dados ou códigos."
+  },
+  {
+    id:"serasa", golpe:true, page:"serasa.acordo.oficial ✔️", kind:"Anúncio",
+    ctx:"Apareceu no Instagram enquanto você rolava o feed.",
+    ui:{type:"ig", page:"serasa.acordo.oficial ✔️", pk:"selo", av:"#7a1fa2", sponsor:true,
+      art:`<div style="position:absolute;inset:0;background:linear-gradient(150deg,#4a0f6b,#a020a0 60%,#e0408a);color:#fff;padding:9% 8%;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="font-size:clamp(14px,4.4vw,19px);font-weight:700;opacity:.9">Feirão Limpa Nome</div>
+        <div><div style="font-size:clamp(46px,15vw,74px);font-weight:700;line-height:.9;letter-spacing:-.04em">99%</div><div style="font-size:clamp(17px,5.4vw,25px);font-weight:700;line-height:1.1">de desconto nas suas dívidas</div></div>
+        <div style="background:#fff;color:#4a0f6b;border-radius:12px;padding:10px 12px;font-weight:700;font-size:clamp(13px,4vw,17px)">Pague R$ 49,90 no Pix e saia do SPC hoje</div></div>`,
+      ak:"desc", link:"serasa-limpanome.online", lk:"dom", title:"Último dia do Feirão Limpa Nome", btn:"Saiba mais",
+      likes:"312", caption:"Consulte seu CPF e quite tudo com um único Pix. Vagas limitadas!", cmts:"Comentários desativados", cmk:"cmts"},
+    flags:[
+      ["selo","O “✔️” faz parte do nome, é um emoji. O selo verdadeiro aparece fora do nome e não pode ser digitado."],
+      ["dom","O site termina em “.online”, não no endereço oficial da empresa."],
+      ["desc","Desconto de 99% e pagamento único por Pix para sair do SPC na hora não existem."],
+      ["cmts","Comentários desativados escondem quem já caiu."],
+      [null,"Negociação de dívidas se faz no app ou site oficial do credor ou do serviço de proteção ao crédito."]],
+    caso:"Anúncios falsos de “feirão limpa nome” usam a marca de empresas conhecidas e cobram uma taxa por Pix que não quita nada."
+  },
+  {
+    id:"loja", golpe:false, page:"lojasredesul", kind:"Anúncio",
+    ctx:"Apareceu no Instagram. Você já comprou nessa loja da sua cidade.",
+    ui:{type:"ig", page:"lojasredesul", pk:"page", av:"#c4410c", verified:true, sponsor:true,
+      art:`<div style="position:absolute;inset:0;background:#f4efe8;color:#2a1a10;padding:9% 8%;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="font-size:clamp(13px,4vw,17px);font-weight:700;color:#c4410c">Lojas Rede Sul · Black Friday</div>
+        <div style="display:flex;align-items:flex-end;gap:12px"><svg viewBox="0 0 120 120" style="width:42%;flex:none"><rect x="14" y="10" width="92" height="104" rx="10" fill="#e3ddd4" stroke="#2a1a10" stroke-width="3"/><rect x="14" y="10" width="92" height="40" rx="10" fill="#d6cfc4" stroke="#2a1a10" stroke-width="3"/><path d="M24 30h10M24 70h10" stroke="#2a1a10" stroke-width="4" stroke-linecap="round"/></svg>
+        <div><div style="font-size:clamp(13px,3.8vw,16px);text-decoration:line-through;opacity:.6">R$ 2.799</div><div style="font-size:clamp(30px,9.5vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1">R$ 2.379</div><div style="font-size:clamp(11px,3.3vw,14px)">ou 10x de R$ 237,90 sem juros</div></div></div>
+        <div style="font-size:clamp(11px,3.2vw,13px);opacity:.75">Geladeira Frost Free 375L · retire na loja ou receba em casa</div></div>`,
+      ak:"preco", link:"lojasredesul.com.br", lk:"dom", title:"Geladeira Frost Free 375L com 15% off", btn:"Comprar",
+      likes:"2.184", caption:"Black Friday até domingo nas lojas e no site. Parcelamos no cartão.", cmts:"Ver todos os 146 comentários · “Comprei a minha semana passada, chegou certinho”", cmk:"cmts"},
+    ok:[
+      ["page","Perfil verificado de uma loja que você já conhece, com selo fora do nome."],
+      ["preco","Desconto de 15%, compatível com promoção real, e parcelamento no cartão."],
+      ["dom","Site com o mesmo nome da loja e terminado em .com.br."],
+      ["cmts","Comentários abertos, com muitas pessoas participando."],
+      [null,"Mesmo assim, prefira entrar digitando o endereço da loja ou pelo app, em vez de clicar no anúncio."]],
+    caso:"Promoções reais têm desconto razoável, aceitam cartão e deixam os comentários abertos. O cartão de crédito ainda permite contestar a compra."
+  },
+  {
+    id:"voz", golpe:true, page:"Áudio do “neto”", kind:"WhatsApp",
+    ctx:"Seu neto tem perfil público no Instagram, com vários vídeos.",
+    ui:{type:"chat", name:"+55 49 9 9xxx-3381", status:"online", av:"#7a4b2a", skin:"#f1d3bd", avk:null,
+      banner:{k:"num", t:"Este número não está salvo nos seus contatos. Adicionar · Bloquear"},
+      items:[
+        {t:"audio", k:"voz", dur:"0:24", time:"21:44"},
+        {t:"tr", k:"segredo", h:"“Vó, sou eu, o Lucas. Bati o carro e tô na delegacia, preciso de R$ 2.000 pro advogado. Não conta pra mãe, por favor.”", time:"21:44"},
+        {k:"ligar", h:"Não liga que tô sem bateria, só manda o Pix", time:"21:45"}]},
+    flags:[
+      ["num","Número novo. O golpista diz que o celular quebrou ou ficou sem bateria."],
+      ["voz","A voz pode ser imitada por inteligência artificial a partir de poucos segundos de vídeo publicado nas redes."],
+      ["segredo","Pedir segredo afasta quem poderia avisar que é golpe."],
+      ["ligar","Impedir a ligação é para você não conseguir confirmar."],
+      [null,"Ligue para o número que você já tem ou para outra pessoa da família. Combinem uma palavra de segurança."]],
+    caso:"A Polícia Civil de São Paulo alertou para golpes com voz clonada por IA, em que criminosos usam gravações curtas para criar áudios falsos pedindo dinheiro.",
+    fonte:"BandNews FM", url:"https://www.band.com.br/bandnews-fm/noticias/policia-alerta-para-golpe-que-usa-ia-para-clonar-voz-de-vitimas-202510101913"
   }
 ];
 
 // ---------- estado do jogador (salvo no aparelho para sobreviver a recarregar ou bloquear a tela) ----------
-const KEY = 'golpe-ou-confiavel-v4';
+const KEY = 'golpe-ou-confiavel-v5';
 let S = null; // { gid, rodada, treino, inicio, name, order:[índices], i, pts, results:[bool] }
 
 // ---------- placar compartilhado ----------
@@ -855,7 +773,7 @@ function shuffle(n){
 }
 function newGame(name, treino){
   S = { gid: Date.now().toString(36) + Math.random().toString(36).slice(2,8), rodada: rodadaAtual, treino: !!treino,
-        inicio: Date.now(), name, order:shuffle(CASES.length), i:0, pts:0, results:[] };
+        inicio: Date.now(), name, order:shuffle(CASES.length), i:0, pts:0, streak:0, results:[] };
   save(); salvarPlacar();
 }
 function cur(){ return CASES[S.order[S.i]]; }
@@ -1020,33 +938,144 @@ function sms(c){
   </article>`;
 }
 
-// mensagens desenhadas como no app de verdade (WhatsApp e SMS)
-const MSG = {
-  parente:{fmt:'chat', status:'online', avk:'comments', skin:'#e8c4a8',
-    banner:{k:null, t:'Este número não está salvo nos seus contatos. Adicionar · Bloquear'},
-    items:[{h:'Oi mãe, tudo bem?', time:'21:40'},{h:'Troquei de número, salva esse aqui', time:'21:40'},
-      {h:'Meu app do banco travou e preciso pagar um boleto hoje', time:'21:41'},
-      {k:'caption', h:'Consegue me fazer um Pix de <b>R$ 1.850</b> agora? Amanhã te devolvo, é urgente', time:'21:41'}]},
-  voz:{fmt:'chat', status:'gravando áudio…', avk:null, skin:'#f1d3bd',
-    banner:{k:'dom', t:'Este número não está salvo nos seus contatos. Adicionar · Bloquear'},
-    items:[{t:'audio', k:'media', dur:'0:24', time:'21:44'},
-      {t:'tr', k:'caption', h:'“Vó, sou eu! Bati o carro, tô na delegacia e preciso de R$ 2.000 agora pro advogado. Não conta pro pai, por favor.”', time:'21:44'},
-      {h:'Vó, me responde rápido', time:'21:45'},
-      {k:'comments', h:'Não liga, tô sem bateria. Manda o Pix que eu te explico', time:'21:45'}]},
-  inss:{fmt:'sms', status:'Remetente: INSS-AVISO', avk:null, when:'Hoje 09:12',
-    items:[{k:'title', h:'INSS: Seu beneficio sera <b>BLOQUEADO em 24h</b>'},
-      {k:'caption', h:'por falta de atualizacao cadastral. Regularize agora pelo link:'},
-      {k:'dom', link:true, h:'inss-atualiza-cadastro.com/regularizar'}]},
-  central:{fmt:'sms', status:'Remetente: BANCO-SEGURO', avk:null, when:'Hoje 23:14',
-    items:[{k:'title', h:'Compra aprovada <b>R$ 1.890,00</b> em LOJA ONLINE 22/11 23:14.'},
-      {k:'caption', h:'Nao reconhece? Ligue AGORA para a Central de Seguranca:'},
-      {k:'dom', link:true, h:'0800 [número removido]'}],
-    note:{k:'comments', t:'Você não fez nenhuma compra hoje.'}}
-};
-Object.entries(MSG).forEach(([id,m])=>{ const c = CASES.find(x=>x.id===id); if(c) c.msg = m; });
+// ---------- telas dos casos (v3) ----------
+function uiChat(c){
+  const u = c.ui;
+  const body = u.items.map((it,ix)=>{
+    const first = ix===0 ? ' first' : '';
+    if(it.t==='audio'){
+      const bars = [8,14,20,12,24,16,10,22,28,16,12,18,26,14,8,18,24,16,10,20,14,10,18,12,8,16].map(h=>`<i style="height:${h}px"></i>`).join('');
+      return sig(it.k, `<div class="aud"><span class="pl">${ICON.play}</span><span class="wv">${bars}</span><span class="du">${it.dur}</span></div><time>${it.time}</time>`, 'bub'+first);
+    }
+    if(it.t==='tr') return sig(it.k, `<em>Transcrição do áudio</em>${it.h}<time>${it.time}</time>`, 'bub tr');
+    return sig(it.k, `${it.h}<time>${it.time}</time>`, 'bub'+first);
+  }).join('');
+  return `
+  <article class="msgapp chat${u.market?' mk':''}" id="post">
+    ${sbar()}
+    <div class="wa-head">
+      <span class="bk" aria-hidden="true">‹</span>
+      <span class="wa-av">${PESSOA(u.av, u.skin)}</span>
+      ${sig(u.avk, `<b>${esc(u.name)}</b><small>${esc(u.status)}</small>`, 'wa-who')}
+      <span class="wa-ic">${u.market?'':ICON.video+ICON.phone}</span>
+    </div>
+    ${u.market?`<div class="mk-item"><span class="mk-ph"></span><div><b>Geladeira Frost Free 375L</b><span>R$ 1.200 · Chapecó</span></div></div>`:''}
+    <div class="wa-body">
+      ${u.banner ? sig(u.banner.k, esc(u.banner.t), 'wa-banner') : ''}
+      <div class="wa-day">Hoje</div>
+      ${body}
+    </div>
+    <div class="wa-in"><span>Mensagem</span><i></i></div>
+  </article>`;
+}
 
-function caso(c){ return c.msg ? (c.msg.fmt==='sms' ? sms(c) : chat(c)) : post(c); }
-const DICAS = { post:['Quem está anunciando?','O link é oficial?','O preço faz sentido?','Tem pressa?'], chat:['Você conhece esse número?','Estão pedindo dinheiro?','Tem pressa ou segredo?'], sms:['Quem enviou?','O link termina em .gov.br?','Pede para ligar ou clicar?'] };
+function uiSms(c){
+  const u = c.ui, n = u.items.length;
+  return `
+  <article class="msgapp sms" id="post">
+    ${sbar()}
+    <div class="sms-head"><span class="sms-av" style="background:${u.av}">${esc(u.ini)}</span><b>${esc(u.name)}</b><small>${esc(u.status)}</small></div>
+    <div class="sms-body">
+      <div class="sms-day">Mensagem de texto<br>${esc(u.when)}</div>
+      ${u.items.map((it,ix)=>sig(it.k, it.h, 'sb'+(ix===n-1?' last':''))).join('')}
+    </div>
+    <div class="sms-in"><span>Mensagem de texto</span></div>
+  </article>`;
+}
+
+function uiMail(c){
+  const u = c.ui;
+  return `
+  <article class="msgapp mail" id="post">
+    ${sbar()}
+    <div class="ml-top"><span>‹ Caixa de entrada</span><span class="ml-ic">⋯</span></div>
+    <div class="ml-body">
+      ${sig(u.sk, `<h3>${esc(u.subject)}</h3>`, 'ml-subj')}
+      <div class="ml-from"><span class="ml-av">${esc(u.fromName[0])}</span>
+        <div>${sig(u.fk, `<b>${esc(u.fromName)}</b><small>&lt;${esc(u.from)}&gt;</small>`, 'ml-addr')}<small class="mu">para ${esc(u.to)} · 08:12</small></div></div>
+      ${u.body.map((p,i)=> i===u.body.length-1 ? sig(u.bk, p, 'ml-p', 'p') : `<p class="ml-p">${p}</p>`).join('')}
+      ${sig(u.lk, `<span class="ml-btn">${esc(u.btn)}</span><span class="ml-url">${esc(u.url)}</span>`, 'ml-link')}
+      <p class="ml-foot">${esc(u.foot)}</p>
+    </div>
+  </article>`;
+}
+
+function uiWeb(c){
+  const u = c.ui;
+  return `
+  <article class="msgapp web" id="post">
+    ${sbar()}
+    <div class="wb-bar">${sig(u.uk, `<span class="lock">🔒</span>${esc(u.url)}`, 'wb-url')}</div>
+    ${u.ad ? sig(u.adk, `<b>Patrocinado</b> · anúncio no resultado da busca`, 'wb-ad') : ''}
+    <div class="wb-page">
+      <div class="wb-hd${u.gov?' gov':''}"><span class="wb-logo">${u.gov?'gov.br':'R$'}</span><div><b>${esc(u.brand)}</b><small>${esc(u.sub)}</small></div></div>
+      <div class="wb-card">${u.card}
+        ${u.fields.length ? sig(u.fk, u.fields.map(([l,v])=>`<label>${esc(l)}<span class="wb-in">${esc(v)}</span></label>`).join(''), 'wb-form') : ''}
+        ${sig(u.ck, esc(u.cta), 'wb-cta'+(u.gov?' gov':''))}
+      </div>
+    </div>
+  </article>`;
+}
+
+function uiPix(c){
+  const u = c.ui;
+  return `
+  <article class="msgapp pixs" id="post">
+    ${sbar()}
+    <div class="px-top"><span>‹</span><b>${esc(u.title)}</b><span></span></div>
+    <div class="px-body">
+      <p class="px-l">Valor</p>
+      <div class="px-v">${esc(u.valor)}</div>
+      <div class="px-rows">${u.rows.map(([l,v,k])=>sig(k, `<span>${esc(l)}</span><b>${esc(v)}</b>`, 'px-r')).join('')}</div>
+      <div class="px-btn">${esc(u.btn)}</div>
+    </div>
+  </article>`;
+}
+
+function uiCall(c){
+  const u = c.ui;
+  return `
+  <article class="msgapp call" id="post">
+    ${sbar()}
+    <div class="cl-hd"><small>Chamada recebida · 00:47</small>${sig(u.nk, `<b>${esc(u.name)}</b><span>${esc(u.num)}</span>`, 'cl-who')}</div>
+    <div class="cl-tr"><p class="cl-cap">O que você está ouvindo</p>
+      ${u.lines.map(l=>sig(l.k, `<em>${esc(l.who)}</em>${esc(l.t)}`, 'cl-l')).join('')}</div>
+    <div class="cl-btns"><span>Silenciar</span><span>Teclado</span><span>Viva-voz</span></div>
+    <div class="cl-end"><i></i></div>
+  </article>`;
+}
+
+function uiIg(c){
+  const u = c.ui;
+  return `
+  <article class="post ig" id="post">
+    <div class="p-head">
+      <div class="avatar" style="background:${u.av}">${esc(u.page.replace(/[^a-z]/gi,'').slice(0,2).toUpperCase())}</div>
+      <div class="who">${sig(u.pk, `<b>${esc(u.page)}${u.verified?' <span class="verified">✓</span>':''}</b>`, 'ig-name')}<small>${u.sponsor?'Patrocinado':''}</small></div>
+      <span class="dots">···</span>
+    </div>
+    ${sig(u.ak, u.art, 'ig-art')}
+    <div class="linkcard"><div class="txt">${sig(u.lk, `<span class="dom-t">${esc(u.link)}</span>`, 'dom', 'span')}<h3>${esc(u.title)}</h3></div><span class="btn">${esc(u.btn)}</span></div>
+    <div class="acts">${ICON.heart}${ICON.comment}${ICON.send}<span class="sp"></span>${ICON.save}</div>
+    <div class="likes">${esc(u.likes)} curtidas</div>
+    <div class="caption"><b>${esc(u.page)}</b> ${esc(u.caption)}</div>
+    ${sig(u.cmk, esc(u.cmts), 'comments')}
+    <div class="ptime">há 3 horas</div>
+  </article>`;
+}
+
+const UI = {chat:uiChat, sms:uiSms, mail:uiMail, web:uiWeb, pix:uiPix, call:uiCall, ig:uiIg};
+function caso(c){ return UI[c.ui.type](c); }
+const ONDE = {chat:'WhatsApp', sms:'SMS', mail:'E-mail', web:'Site', pix:'Pagamento', call:'Ligação', ig:'Anúncio'};
+const DICAS = {
+  chat:['O número está salvo?','O que estão pedindo?','Para quem vai o dinheiro?'],
+  sms:['Você pediu isso?','Tem link?','Pede para repassar algo?'],
+  mail:['Qual o domínio do remetente?','Para onde o botão leva?','Tem prazo ou ameaça?'],
+  web:['O endereço é oficial?','Chegou por anúncio?','Pede senha ou taxa?'],
+  pix:['Quem é o beneficiário?','Bate com quem cobrou?'],
+  call:['Quem ligou para quem?','O que estão pedindo?'],
+  ig:['O selo é verdadeiro?','O link é da empresa?','O preço faz sentido?']
+};
 
 function render(){
   const c = cur();
@@ -1054,15 +1083,15 @@ function render(){
   document.body.classList.add('playing');
   promptEl.hidden = false;
   promptEl.textContent = `Caso ${S.i+1} de ${CASES.length}`;
-  const tipo = c.msg ? c.msg.fmt : 'post';
-  const onde = tipo==='chat' ? 'Chegou no seu WhatsApp.' : tipo==='sms' ? 'Chegou por SMS.' : 'Apareceu no seu feed.';
+  const tipo = c.ui.type;
   stage.innerHTML = `
   <div class="play">
     <div class="dev">${caso(c)}</div>
     <aside class="side" id="side">
       <section class="ask">
-        <p class="q">Caso ${S.i+1} de ${CASES.length} · ${c.msg ? (tipo==='chat'?'WhatsApp':'SMS') : 'Anúncio'}</p>
-        <h2>${onde} Você confiaria?</h2>
+        <p class="q">Caso ${S.i+1} de ${CASES.length} · ${c.kind}${S.streak>=2?` · <span class="streak">sequência de ${S.streak}</span>`:''}</p>
+        <p class="ctx">${esc(c.ctx)}</p>
+        <h2>Golpe ou confiável?</h2>
         <ul class="tips">${DICAS[tipo].map(d=>`<li>${d}</li>`).join('')}</ul>
       </section>
       <div class="vote" id="vote">
@@ -1080,7 +1109,9 @@ function answer(saidScam){
   const c = cur();
   const right = saidScam === c.golpe;
   S.results.push(right);
-  if(right) S.pts += 100;
+  const bonus = right && (S.streak||0) >= 2 ? 50 : 0;
+  S.streak = right ? (S.streak||0)+1 : 0;
+  if(right) S.pts += 100 + bonus;
   save(); salvarPlacar();
   drawProgress();
   document.getElementById('vote').remove();
@@ -1106,7 +1137,7 @@ function answer(saidScam){
   box.innerHTML = `
     <div class="verdict">
       <span class="stamp ${c.golpe?'scam':'safe'}">${c.golpe?'Golpe':'Confiável'}</span>
-      <b>${right?'Você acertou! +100':'Não foi dessa vez.'}</b>
+      <b>${right?`Você acertou! +${100+bonus}${bonus?' (bônus de sequência)':''}`:'Não foi dessa vez.'}</b>
     </div>
     <h4>${c.golpe?'Os sinais que denunciavam':'Por que é confiável'}</h4>
     <ol>${list}</ol>
