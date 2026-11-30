@@ -773,3 +773,31 @@ b{font-weight:700}
 #favor .fv-c .ul2 li b{color:#fff}
 #favor .fv-c .ul2 li::before{background:#F16001}
 #favor .fv-c .ico{border-color:rgba(255,255,255,.3)!important}
+
+/* ajustes v5: Pix na loja falsa, link com 2 cards */
+#s5 .three{grid-template-columns:1.2fr 1fr}
+#compras .ck{grid-column:1/-1;border:1.5px solid var(--line2);border-radius:24px;padding:20px 26px;background:rgba(255,255,255,.03)}
+#compras .ck-h{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+#compras .ck-h b{font-size:22px}
+#compras .ck-h .xs{margin-left:auto}
+#compras .ck-pix{background:#32bcad;color:#fff;font-weight:800;font-size:18px;padding:4px 12px;border-radius:8px;letter-spacing:.02em}
+#compras .ck-b{display:flex;align-items:center;gap:24px;padding-top:14px}
+#compras .ck-b>div:first-child{flex:1}
+#compras .ck-who{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:2px 0}
+#compras .ck-v{text-align:right}
+#compras .ck-v b{font-size:30px;letter-spacing:-.02em}
+/* ajustes v6: compras compacto e alinhado */
+#compras .wrap{align-items:stretch}
+#compras .win{display:flex;flex-direction:column}
+#compras .store{padding:28px 32px;gap:28px 30px;flex:1;align-content:center}
+#compras .pimg{height:300px;padding:16px}
+#compras .pimg svg{width:88%}
+#compras .store .col{gap:12px!important}
+#compras .store .chip{font-size:20px;padding:8px 18px}
+#compras .store b.or{font-family:inherit;font-size:60px!important}
+#compras .bd{width:34px;height:34px;font-size:17px}
+#compras .ck{padding:16px 22px}
+#compras .ck-h{padding-bottom:10px}
+#compras .ck-b{padding-top:10px}
+#compras .ck-who{font-size:26px}
+#compras .ck-v b{font-size:26px}
